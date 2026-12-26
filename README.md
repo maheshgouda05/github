@@ -1,1 +1,3 @@
-hi,hello everyone # github
+# GitHub
+
+Hi, hello everyone! Welcome to this repository.
