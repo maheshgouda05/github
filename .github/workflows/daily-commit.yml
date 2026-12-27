@@ -3,7 +3,7 @@ name: Daily Automated Commits
 
 on:
   schedule:
-    - cron: '45 2,8,14 * * *'
+    - cron: '45 2,8,14,20 * * *'
   workflow_dispatch:
 
 permissions:
